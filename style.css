@@ -1,0 +1,33 @@
+* {
+  font-family: Arial;
+  justify-content: center;
+  text-align: center;
+}
+.main-contenar {
+  max-height: 250px;
+  max-width: 550px;
+  border: 2px solid blue;
+  border-radius: 25px;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+  box-shadow: inset 0 0 10px blue;
+}
+.main-contenar:focus {
+  box-shadow: inset 0 0 10px blue;
+  margin: 10px 5px;
+}
+.main-contenar ul {
+  list-style: none;
+  list-style-position: initial;
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  text-align: center;
+}
+.main-contenar ul li {
+  height: 2pc;
+  min-width: 7pc;
+  border: 2px solid blue;
+  border-radius: 25px;
+}
